@@ -13,6 +13,10 @@ Planned Repository structure:
 * `/api` API endpoint (authenticated with HttpBasicAuth
 * `/staging` prefix for the staging repository used for the build process to stage packages. Access should be restricted to the build processes itself. Again authenticated via HttpBasicAuth and secured by HTTPS only (aptly key: `lcas_stage`)
 
+The current repository structure is here:
+![aptly structure](https://lcas.lincoln.ac.uk/apt/aptly_graph.png)
+
+
 Other endpoints are possible if and when needed. Authentication and https envelop implemented on main Reverse Proxy Server, not aptly itself. Generally, we only provide Debian packages for the main Ubuntu distribution and ROS2 distribution pair, e.g. `humble` on `jammy`. Default architecture is amd64, but support for arm64 is provided. 
 
 ## ROSDistro
